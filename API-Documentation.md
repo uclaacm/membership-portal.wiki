@@ -49,7 +49,7 @@ This API is entirely stateless and utilizes **JSON Web Tokens** to authenticate 
 Authorization: Bearer <TOKEN HERE>
 ```
 
-Note that even if you're setting this header and sending a valid token, it may have expired or been invalidated for some reason. Therefore, if the `error.status` field is `401` for any route, the user should be redirected to the login page.
+Note that even if you're setting this header and sending a valid token, it may have expired or been invalidated for some reason. Therefore, if the `error.status` field is `401` for any route, the user should be redirected to the login page. _NOTE: There are exceptions to this (e.g. user wants to change their password but they enter their current password incorrectly) so make sure to read the documentation for **all** API calls to see what error codes it returns under what circumstances_.
 
 ## API Versions
 
