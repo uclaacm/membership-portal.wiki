@@ -52,10 +52,10 @@ The `year` field must be a number in the range `[1, 2, 3, 4, 5]`, representing v
 
 Common errors thrown by this call (`[error.status] error.message`):
 
-- **`[200] Passwords do not match`** – Either the `newPassword` and `confPassword` fields do not match or one of them is blank
-- **`[200] New password must be at least 8 characters`** – New password must be at least 8 characters
 - **`[400] Bad Request`** – The call is probably missing the `user` object in the body
 - **`[400] The password field is required`** – The `user` object is missing the password field
+- **`[200] Passwords do not match`** – Either the `newPassword` and `confPassword` fields do not match or one of them is blank
+- **`[200] New password must be at least 8 characters`** – New password must be at least 8 characters
 - **`[401] Invalid password`** – The user entered their current password incorrectly
 
 A successful call to this API will return the updated user information. For example, continuing the `John Smith` user example from above:
