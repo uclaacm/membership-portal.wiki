@@ -43,4 +43,4 @@ Successful requests will have a `null` error object and failed requests will hav
 
 The API has a versioning system embedded in the URL to make cross-compatibility, simultaneous development/support, and future-proofing possible.
 
-* [Version 1]()
+* [Version 1](https://github.com/ucladevx/membership-portal/wiki/API-Version-1)
