@@ -43,7 +43,7 @@ Successful requests will have a `null` error object and failed requests will hav
 
 Some API routes require the user to be authenticated (and some require a certain privilege level, such as admin). If a **protected** route is accessed without proper authentication or with an _expired token_, the `error.status` field will be set to `401 (Unauthorized)`. If a **protected** route is accessed without proper privilege, the `error.status` field will be set to `403 (Forbidden)`. 
 
-This API is entirely stateless and utilizes **JSON Web Tokens** to authenticate users. The process of obtaining a token can be found at [`/app/api/v1/auth/login`](). Assuming you've obtained a token, you can access a protected route by setting the `Authorization` header field in each request. The value of the set header must be `Bearer ` followed by the token. Example:
+This API is entirely stateless and utilizes **JSON Web Tokens** to authenticate users. The process of obtaining a token can be found at [`/app/api/v1/auth/login`](https://github.com/ucladevx/membership-portal/wiki/API-Version-1:-Authentication#post-appapiv1authlogin). Assuming you've obtained a token, you can access a protected route by setting the `Authorization` header field in each request. The value of the set header must be `Bearer ` followed by the token. Example:
 
 ```
 Authorization: Bearer <TOKEN HERE>
