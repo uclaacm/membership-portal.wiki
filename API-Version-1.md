@@ -12,7 +12,7 @@ Public APIs can be accessed without a token.
 
 Protected APIs must set an `Authorization` header and provide a valid token.
 
-* [User](https://github.com/ucladevx/membership-portal/wiki/API-Version-1:-Authentication) (`/app/api/v1/user`)
+* [User](https://github.com/ucladevx/membership-portal/wiki/API-Version-1:-User) (`/app/api/v1/user`)
 * [Events]() (`/app/api/v1/event`)
 * [Attendance]() (`/app/api/v1/attendance`)
 * [Leaderboard]() (`/app/api/v1/leaderboard`)
