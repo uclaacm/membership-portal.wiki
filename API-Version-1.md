@@ -5,7 +5,7 @@ The version ID of this version is `v1`. You'll see it in paths such as `/app/api
 Public APIs can be accessed without a token.
 
 * [Authentication]() (`/app/api/v1/auth`)
-* [Server Health]() (`/app/api/v1/health`)
+* [Server Health](https://github.com/ucladevx/membership-portal/wiki/API-Version-1:-Server-Health) (`/app/api/v1/health`)
 
 
 ## Protected APIs
