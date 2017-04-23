@@ -39,6 +39,18 @@ Successful requests will have a `null` error object and failed requests will hav
 }
 ```
 
+## Authentication
+
+Some API routes require the user to be authenticated (and some require a certain privilege level, such as admin). If a **protected** route is accessed without proper authentication or with an _expired token_, the `error.status` field will be set to `401 (Unauthorized)`. If a **protected** route is accessed without proper privilege, the `error.status` field will be set to `403 (Forbidden)`. 
+
+This API is entirely stateless and utilizes **JSON Web Tokens** to authenticate users. The process of obtaining a token can be found at [`/app/api/v1/auth/login`](). Assuming you've obtained a token, you can access a protected route by setting the `Authorization` header field in each request. The value of the set header must be `Bearer ` followed by the token. Example:
+
+```
+Authorization: Bearer <TOKEN HERE>
+```
+
+Note that even if you're setting this header and sending a valid token, it may have expired or been invalidated for some reason. Therefore, if the `error.status` field is `401` for any route, the user should be redirected to the login page.
+
 ## API Versions
 
 The API has a versioning system embedded in the URL to make cross-compatibility, simultaneous development/support, and future-proofing possible.
