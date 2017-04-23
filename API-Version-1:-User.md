@@ -63,7 +63,7 @@ A successful call to this API will return the updated user information. For exam
 ```bash
 $ curl -H "Authorization: Bearer <TOKEN>" \
        --request PATCH \ 
-       --data '{ "password": "test1234", major: "Computer Science"' \
+       --data '{ "password": "test1234", "major": "Computer Science"' \
        http://localhost/app/api/v1/user
 
 {
