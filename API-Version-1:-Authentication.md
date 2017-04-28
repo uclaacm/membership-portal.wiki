@@ -23,10 +23,46 @@ A successful call to this API will return an authorization token that should be 
 ```bash
 $ curl --request POST \ 
        --data '{ "password": "test1234", "email": "jsmith@example.com"' \
-       http://localhost/app/api/v1/user
+       http://localhost/app/api/v1/auth/login
 
 {
     "error": null,
     "token": "eyJhbGciOiJIUzI1NiIsInR5cCI5IkpXVCJ9.eyJ1dWlkIjoiZDlkNDNjMmMtYmU0YS00NjNkLTk6YmUtZTM3ODhiOWQ2ZmRlIiwiYWRtaW4iOnRydWUsImlhdCI6MTQ5MjkxOTk4MiwiZXhwIjoxNDkzMDA2MzgyfQ.Uh21531Umq8VEt2eX142qV-9TOQqRYFuvwFgsPVaKWU"
+}
+```
+
+### `POST /app/api/v1/auth/register`
+
+This route does not require authentication. It allows you to `POST` a new user. It requires a body with the following schema:
+
+```javascript
+{
+    user: {
+        email    : { type: String,  required: true },
+        picture  : { type: String,  required: true },
+        firstName: { type: String,  required: true },
+        lastName : { type: String,  required: true },
+        year     : { type: Integer, required: true, validValues: [1, 2, 3, 4, 5] },
+        password : { type: String,  required: true, length: >10 },
+        major    : { type: String,  required: true }
+    }
+}
+```
+
+Common errors thrown by this call (`[error.status] error.message`):
+- **`[400] User must be provided`** – the body is missing a top-level `user` field
+- **`[400] Password must be provided`** – the body is missing a `password` field in the `user`
+- **`[400] Password should be at least 10 characters long`**
+
+A successful call to this API will return the public profile of the user.
+
+```bash
+$ curl --request POST \ 
+       --data '{ "user": {<user_data>} }' \
+       http://localhost/app/api/v1/auth/register
+
+{
+    "error": null,
+    "user": <user_public>
 }
 ```
