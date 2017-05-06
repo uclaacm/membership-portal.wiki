@@ -15,7 +15,7 @@ Common errors thrown by this call (`[error.status] error.message`):
 - **`[200] Invalid email or password`**
     - A user for that email was not found
     - The password for that email does not match
-- **`[403] Please activate your account`** – The user has not activated their account by clicking on the link sent to their email. They need to activate their account before they can log in
+- **`[401] Please activate your account`** – The user has not activated their account by clicking on the link sent to their email. They need to activate their account before they can log in
 - **`[403] Your account has been blocked`** – The user has been blacklisted from the service. Unless manually edited, they cannot log into the system.
 
 A successful call to this API will return an authorization token that should be used on subsequent requests to protected API calls. Assuming that there is a user `jsmith@example.com` with password `test1234`, an example exchange would look like the following:
