@@ -4,3 +4,4 @@
     * [Authentication](https://github.com/ucladevx/membership-portal/wiki/API-Version-1:-Authentication)
     * [Server Health](https://github.com/ucladevx/membership-portal/wiki/API-Version-1:-Server-Health)
     * [User](https://github.com/ucladevx/membership-portal/wiki/API-Version-1:-User)
+    * [Events] (https://github.com/ucladevx/membership-portal/wiki/API-Version-1:-Events)
