@@ -92,12 +92,9 @@ This route requires authentication, as well as **admin privileges**. It adds a s
 - `description`
 - `startDate`
 - `endDate`
-
-In addition to the fields defined under the `event` schema, the following fields may also be specified:
-
 - `attendanceCode` -- the attendance code for the event
 
-The rest are optional, except the `uuid` field, which is not allowed to be specified. If the request was successful, an HTTP response with status code `200` will be issued with a JSON body containing a top-level `event` object that contains the full details of the newly created event:
+Although not required, it is recommended that the `attendancePoints` field be set as well. By default, it is 0. The other fields are optional, except the `uuid` field, which is not allowed to be specified. If the request was successful, an HTTP response with status code `200` will be issued with a JSON body containing a top-level `event` object that contains the full details of the newly created event:
 
 ```javascript
 {
