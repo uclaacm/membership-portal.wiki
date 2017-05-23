@@ -84,7 +84,7 @@ This route requires authentication. It works just like the `GET /app/api/v1/even
 
 This route requires authentication. It works just like the `GET /app/api/v1/event` route in the case that no UUID is provided, except it only returns events that are in the future. If there are no future events, the `events` field will be empty. Otherwise, it will be an array of `event` objects.
 
-### `POST /app/api/v1/event/:uuid`
+### `POST /app/api/v1/event`
 
 This route requires authentication, as well as **admin privileges**. It adds a specified event to the organization's event list. The body must be a JSON object with a top-level `event` object which specifies the parameters of the event. Refer to the `event` object schema above for full details. The following fields are required:
 
