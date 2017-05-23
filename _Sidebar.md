@@ -5,3 +5,4 @@
     * [Server Health](https://github.com/ucladevx/membership-portal/wiki/API-Version-1:-Server-Health)
     * [User](https://github.com/ucladevx/membership-portal/wiki/API-Version-1:-User)
     * [Events](https://github.com/ucladevx/membership-portal/wiki/API-Version-1:-Events)
+    * [Attendance](https://github.com/ucladevx/membership-portal/wiki/API-Version-1:-Attendance)
