@@ -47,7 +47,7 @@ The body must be a JSON request with a top-level field `event`, which has an `at
 }
 ```
 
-If the request was successful, a `null` top-level `error` field will be returned. Otherwise, the errors that this call can throw are (`[error.status] error.message`):
+If the request was successful, a top-level `event` field and a `null` `error` field will be returned. The `event` field gives details about the event that matched the code and was marked as attended. Otherwise, the errors that this call can throw are (`[error.status] error.message`):
 
 - **`[400] An event with that attendance code doesn't exist`**
 - **`[200] You can only enter the attendance code during the event`**
