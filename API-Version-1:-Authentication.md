@@ -43,7 +43,7 @@ This route does not require authentication. It allows you to `POST` a new user. 
         firstName: { type: String,  required: true },
         lastName : { type: String,  required: true },
         year     : { type: Integer, required: true, validValues: [1, 2, 3, 4, 5] },
-        password : { type: String,  required: true, length: >10 },
+        password : { type: String,  required: true, length: >=10 },
         major    : { type: String,  required: true }
     }
 }
