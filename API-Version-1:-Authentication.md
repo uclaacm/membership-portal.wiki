@@ -39,7 +39,7 @@ This route does not require authentication. It allows you to `POST` a new user. 
 {
     user: {
         email    : { type: String,  required: true },
-        picture  : { type: String,  required: true },
+        profileId: { type: String },
         firstName: { type: String,  required: true },
         lastName : { type: String,  required: true },
         year     : { type: Integer, required: true, validValues: [1, 2, 3, 4, 5] },
