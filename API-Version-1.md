@@ -15,4 +15,4 @@ Protected APIs must set an `Authorization` header and provide a valid token.
 * [User](https://github.com/ucladevx/membership-portal/wiki/API-Version-1:-User) (`/app/api/v1/user`)
 * [Events](https://github.com/ucladevx/membership-portal/wiki/API-Version-1:-Events) (`/app/api/v1/event`)
 * [Attendance](https://github.com/ucladevx/membership-portal/wiki/API-Version-1:-Attendance) (`/app/api/v1/attendance`)
-* [Leaderboard]() (`/app/api/v1/leaderboard`)
+* [Leaderboard](https://github.com/ucladevx/membership-portal/wiki/API-Version-1:-Leaderboard) (`/app/api/v1/leaderboard`)
