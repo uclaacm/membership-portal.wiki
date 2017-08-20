@@ -9,8 +9,8 @@ The schema for an `event` object is as follows:
     uuid: String,
     // event organization, e.g. ACM
     organization: String,
-    // event committee, e.g. Hack (empty string means Board or general)
-    committee: { type: [String], in: ['ICPC','Hack','VRCG','AI','ACM-W',''] },
+    // event committee, e.g. 'Hack' (empty string means Board or general)
+    committee: String,
     // URL of cover image
     cover: String,
     // title of event
