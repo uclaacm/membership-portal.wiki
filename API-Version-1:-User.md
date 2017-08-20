@@ -79,3 +79,56 @@ $ curl -H "Authorization: Bearer <TOKEN>" \
     }
 }
 ```
+
+### `GET /app/api/v1/user/activity`
+
+The route requires authentication. It returns the user's activity over the lifetime of their account. For now, that just includes when the account was created and which events they attended, but this can be expanded in the future. The `activity` object has the following schema:
+
+```javascript
+{
+    // a unique identifier for this activity
+    uuid: { type: String, required: true },
+    // the user ID for the activity
+    user: { type: String, required: true },
+    // the type of the activity
+    type: { type: String, required: true },
+    // the date of the activity
+    date: { type: Date, required: true },
+    // description (contains name of event if the type is ATTEND_EVENT)
+    description: { type: String, required: false },
+    // points earned from activity
+    pointsEarned: { type: Number, required: false },
+    
+}
+```
+
+Currently, the supported types of events are
+
+- `ATTEND_EVENT` — when a user attends an event. The activity also returns how many points the user earned from the event (under the `pointsEarned` field) and what its name is (under the `description` field)
+- `ACCOUNT_CREATE` — when the user created their account
+
+Calling the API returns a top-level `error` object (as usual) as well as an `activity` field, which contains an array of `activity` objects **in chronological order**. An example call:
+
+```bash
+$ curl -H "Authorization: Bearer <TOKEN>" http://localhost/app/api/v1/user/activity
+
+{
+    "error": null,
+    "activity": [
+        {
+            "uuid": "a53ec89f-0c96-4219-b9cb-ec811e3cfc6c",
+            "user": "fc452002-edc0-49a9-866e-8fbfc697335c",
+            "type": "ACCOUNT_CREATE",
+            "date": "2017-08-20T18:56:22.726Z"
+        },
+        {
+            "uuid": "105298bb-6f44-4604-9690-213a09f19c08",
+            "user": "fc452002-edc0-49a9-866e-8fbfc697335c",
+            "type": "ATTEND_EVENT",
+            "date": "2017-08-24T06:17:13.257Z",
+            "description": "ACM Fall General Meeting",
+            "pointsEarned": 20
+        },
+    ]
+}
+```
