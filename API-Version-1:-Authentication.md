@@ -38,13 +38,13 @@ This route does not require authentication. It allows you to `POST` a new user. 
 ```javascript
 {
     user: {
-        email    : { type: String,  required: true },
-        profileId: { type: String },
-        firstName: { type: String,  required: true },
-        lastName : { type: String,  required: true },
-        year     : { type: Number, required: true, validValues: [1, 2, 3, 4, 5] },
+        email    : { type: String,  required: true  },
+        profileId: { type: String   required: false },
+        firstName: { type: String,  required: true  },
+        lastName : { type: String,  required: true  },
+        year     : { type: Number,  required: true, validValues: [1, 2, 3, 4, 5] },
         password : { type: String,  required: true, length: >=10 },
-        major    : { type: String,  required: true }
+        major    : { type: String,  required: true  }
     }
 }
 ```
