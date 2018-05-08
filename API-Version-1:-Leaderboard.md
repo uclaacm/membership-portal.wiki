@@ -55,4 +55,4 @@ $ curl -H "Authorization: Bearer <token>" localhost/app/api/v1/leaderboard
     ]
 }
 ```
-Note: ActivityObject is defined [here](https://github.com/uclaacm/membership-portal/wiki/API-Version-1:-User)
+Note: ActivityObject is defined [here](https://github.com/uclaacm/membership-portal/wiki/API-Version-1:-User) under /app/api/v1/user/activity
