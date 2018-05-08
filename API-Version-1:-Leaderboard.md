@@ -23,7 +23,7 @@ $ curl -H "Authorization: Bearer <token>" localhost/app/api/v1/leaderboard
     "error": null,
     "leaderboard": [
         {
-            "Activity": [ActivityObject, ... ActivityObject],
+            "activity": [ActivityObject, ... ActivityObject],
             "firstName": "Abdul",
             "lastName": "Taheri",
             "major": "Computer Science",
@@ -33,7 +33,7 @@ $ curl -H "Authorization: Bearer <token>" localhost/app/api/v1/leaderboard
             "year": 2
         },
         {
-            "Activity": [ActivityObject, ... ActivityObject],
+            "activity": [ActivityObject, ... ActivityObject],
             "firstName": "Nina",
             "lastName": "Kim",
             "major": "Electrical Engineering",
@@ -43,7 +43,7 @@ $ curl -H "Authorization: Bearer <token>" localhost/app/api/v1/leaderboard
             "year": 3
         },
         {
-            "Activity": [ActivityObject, ... ActivityObject],
+            "activity": [ActivityObject, ... ActivityObject],
             "firstName": "Emma",
             "lastName": "Vasquez",
             "major": "Computer Science and Engineering",
@@ -55,3 +55,4 @@ $ curl -H "Authorization: Bearer <token>" localhost/app/api/v1/leaderboard
     ]
 }
 ```
+Note: ActivityObject is defined [here](https://github.com/uclaacm/membership-portal/wiki/API-Version-1:-User)
