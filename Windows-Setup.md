@@ -1,6 +1,6 @@
 ### Setting up this project for Windows can be a huge pain (trust me)
 
-# Setting up Vagrant
+# Setting up with Vagrant
 We'll use Vagrant with VirtualBox to create a virtual machine to run the application. The reason why we do this is because Docker doesn't work on Windows machines (unless you have the educational version), and Docker toolbox is really old and outdated.
 
 ## Installing Vagrant
