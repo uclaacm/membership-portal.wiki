@@ -13,7 +13,7 @@ We'll use Vagrant with VirtualBox to create a virtual machine to run the applica
 
 ## Running the backend
 When you run `make` in the membership-portal-deployment repo, you might encounter an error saying that the node.js bindings for bcrypt can't be found. To get around this, try the following
-1. Because we mount a volume (shares the filesystem with the docker container) in our docker-compose file, whatever changes you make on your host machine should be reflected in the container as well. So you should be able to run `npm rebuild bcrypt` in the membership-portal directory.
+1. Because we mount a volume (shares the filesystem with the docker container) in our docker-compose file, whatever changes you make on your host machine should be reflected in the container as well. So you should be able to run `npm rebuild bcrypt --buiild-from-source` in the membership-portal directory.
 2. Try `node -e 'require("bcrypt")'`. This command should now work (returns the functions in the bcrypt module).
 
 Occasionally, you might also get the error `/bin/sh: nodemon: not found`. In this case, try installing it globally via `yarn add global nodemon`
