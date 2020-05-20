@@ -56,3 +56,9 @@ Note that even if you're setting this header and sending a valid token, it may h
 The API has a versioning system embedded in the URL to make cross-compatibility, simultaneous development/support, and future-proofing possible.
 
 * [Version 1](https://github.com/ucladevx/membership-portal/wiki/API-Version-1)
+
+## Development
+
+It's recommended to install **Postman** to create requests and view responses.
+
+To populate the database with test users and events, send a `GET` request to `/app/api/v1/health/setup`. To get an access token, send a login request with a test username and password. The response will contain the token...use this token in requests when accessing protected resources.
