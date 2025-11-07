@@ -16,3 +16,9 @@ Protected APIs must set an `Authorization` header and provide a valid token.
 * [Events](https://github.com/ucladevx/membership-portal/wiki/API-Version-1:-Events) (`/app/api/v1/event`)
 * [Attendance](https://github.com/ucladevx/membership-portal/wiki/API-Version-1:-Attendance) (`/app/api/v1/attendance`)
 * [Leaderboard](https://github.com/ucladevx/membership-portal/wiki/API-Version-1:-Leaderboard) (`/app/api/v1/leaderboard`)
+
+## Partially Protected APIs
+
+Partially Protected APIs have a combination of Protected routes and Public routes (refer above).
+
+* [Images](https://github.com/uclaacm/membership-portal/wiki/API-Version-1:-Images) (`/app/api/v1/image`)
